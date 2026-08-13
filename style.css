@@ -1,0 +1,329 @@
+/* Variables de Colores Llamativos */
+:root {
+    --negro-fondo: #0a0a0a;
+    --rosa-llamativo: #ff2a75;
+    --dorado: #d4af37;
+    --blanco: #ffffff;
+    --gris-oscuro: #1a1a1a;
+}
+
+/* Estilos Generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--negro-fondo);
+    color: var(--blanco);
+}
+
+/* Barra de Navegación */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: var(--gris-oscuro);
+    border-bottom: 3px solid var(--rosa-llamativo);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--dorado);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: var(--blanco);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--rosa-llamativo);
+}
+
+/* Botón Hamburguesa */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 21px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    z-index: 1001;
+}
+
+.menu-toggle span {
+    width: 100%;
+    height: 3px;
+    background-color: var(--rosa-llamativo);
+}
+
+/* --- BLOQUE DE VIDEOS INFINITOS --- */
+.hero-videos {
+    position: relative;
+    width: 100%;
+    min-height: 70vh;
+    background-color: var(--negro-fondo);
+    overflow: hidden;
+}
+
+/* Cuadrícula rígida con espacio de 3mm */
+.video-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 3mm;
+    width: 100%;
+    height: 90vh;
+    background-color: var(--negro-fondo);
+    /* El fondo negro se verá en la separación de 3mm */
+}
+
+.video-item {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: #000;
+    /* Evita parpadeos blancos al reiniciar el bucle */
+}
+
+/* Capa oscura unificada sobre los videos */
+.video-item::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 1;
+}
+
+.video-item video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    /* Optimiza el renderizado del video continuo en navegadores */
+    will-change: transform;
+}
+
+/* Texto Flotante principal */
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.btn-primary {
+    pointer-events: auto;
+    background-color: transparent;
+    color: #ff2a75;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 25px;
+    border: 3px solid;
+    transition: all 0.3s ease;
+    margin-top: 15px;
+
+}
+
+.btn-primary:hover {
+    background-color: transparent;
+    border-color: var(--rosa-llamativo);
+    color: var(--rosa-llamativo);
+}
+
+.hero-overlay h1 {
+    font-size: 3rem;
+    color: var(--blanco);
+    text-shadow: 3px 2px 2px #000000;
+    );
+}
+
+.hero-overlay p {
+    font-size: 1.3rem;
+    color: var(--dorado);
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.9);
+}
+
+/*logoJoskars*/
+.logojoskars {
+    width: auto;
+    height: auto;
+    background-color: #111111;
+    margin-top: 25px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.imglogo {
+    width: auto;
+    height: 350px;
+    padding: 15px;
+
+}
+
+#telef {
+    background: linear-gradient(135deg, rgba(212, 175, 55, 0.7), rgba(184, 134, 11, 0.3));
+    ;
+}
+
+h1 {
+    text-shadow: 2px 2px 2px #000000;
+    );
+}
+
+.section-servicios {
+    padding: 20px 20px;
+    text-align: center;
+    background-color: #111;
+}
+
+.section-servicios h2 {
+    color: var(--dorado);
+    margin-bottom: 20px;
+}
+
+#slogan {
+    font-size: 1.9rem;
+    text-shadow: 3px 2px 2px #000000;
+    );
+
+}
+
+.section-ubicacion{
+    margin: 10px;
+    padding: 20px 20px;
+}
+#ubicacion{
+    padding: 20px;
+    text-align: center;
+    color: white;
+    font-size: 1rem;
+    padding-bottom: 10px;
+}
+
+
+/* --- RESPONSIVO (Celulares) --- */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: flex;
+    }
+
+    .nav-links {
+        position: fixed;
+        right: -100%;
+        top: 0;
+        width: 75%;
+        height: 100vh;
+        background-color: rgba(10, 10, 10, 0.98);
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 35px;
+        transition: right 0.3s ease;
+        border-left: 2px solid var(--dorado);
+    }
+
+    .nav-links.active {
+        right: 0;
+    }
+
+    /* Los 4 videos se mantienen en bloque vertical conservando los 3mm de separación */
+    .video-container {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(4, 1fr);
+        height: auto;
+        gap: 3mm;
+    }
+
+    .video-item {
+        height: 26vh;
+    }
+
+    .hero-videos {
+        min-height: auto;
+    }
+
+    .hero-overlay h1 {
+        font-size: 1.8rem;
+    }
+
+    #slogan {
+        font-size: 1.2rem;
+    }
+
+    .imglogo {
+        width: auto;
+        height: 220px;
+        padding: 15px;
+
+    }
+
+    .logojoskars {
+        margin-top: 10px;
+
+    }
+
+    #slogan {
+        font-size: 16px;
+        text-shadow: 3px 2px 2px #000000;
+    }
+    
+ #ubicacion{
+    padding: 5px 0px 20px 0px;
+    text-align: center;
+    color: white;
+    font-size: 0.75rem;
+    
+}   
+    
+    
+
+}
+
+
+
+
+
+
+
+
+
+
+
+

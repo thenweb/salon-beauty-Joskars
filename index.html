@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Courgette&family=Pacifico&display=swap" rel="stylesheet">
+
+    <title>Joskars Salón de Belleza</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Menú de Navegación -->
+    <nav class="navbar">
+        <div class="logo" style="">Joskar´s</div>
+
+        <!-- Botón Hamburguesa (Solo celular) -->
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#ubicacion">Ubicación</a></li>
+        </ul>
+    </nav>
+
+    <!-- Cabezal con Cuadrícula de 4 Videos en Bucle Infinito -->
+    <header class="hero-videos" id="inicio">
+        <div class="video-container">
+            <!-- Video 1 -->
+            <div class="video-item">
+                <video autoplay loop muted playsinline preload="auto">
+                    <source src="videos/peluqueria11.mp4" type="video/mp4">
+                </video>
+            </div>
+            <!-- Video 2 -->
+            <div class="video-item">
+                <video autoplay loop muted playsinline preload="auto">
+                    <source src="videos/peluqueria12.mp4" type="video/mp4">
+                </video>
+            </div>
+            <!-- Video 3 -->
+            <div class="video-item">
+                <video autoplay loop muted playsinline preload="auto">
+                    <source src="videos/peluqueria13.mp4" type="video/mp4">
+                </video>
+            </div>
+            <!-- Video 4 -->
+            <div class="video-item">
+                <video autoplay loop muted playsinline preload="auto">
+                    <source src="videos/peluqueria14.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+
+        <!-- Texto Superpuesto Llamativo -->
+        <div class="hero-overlay">
+            <h1>Bienvenidos a "Joskar´s"</h1>
+            <p translate="no" style="font-stretch: expanded; fill: white; stroke: black; stroke-width: 4px; font-size: 20px; font-weight: bold; padding: 2px;">SALÓN & BEAUTY SPA</p>
+            <p id="slogan">Tu Belleza es Nuestra mejor Obra de Arte...</p>
+            <p style="color:#ffffff; padding: 15px; padding: 20px 0px 0px 0px; font-family: monospace; font-weight: bold;">RESERVA TU CITA</p>
+
+            <a href="#contacto" class="btn-primary" id="telef">0424-6043933</a>
+
+            <a href="#contacto" class="btn-primary" id="telef"> 0424-6123118</a>
+        </div>
+    </header>
+    <!---Logo------>
+    <div class="logojoskars"><img class="imglogo" src="img/Logo-Joskars.png" alt=""></div>
+
+
+
+    <!-- Sección de Servicios -->
+    <section id="servicios" class="section-servicios">
+        <h2>Nuestros Servicios</h2>
+        <p>Estilismo • Manicura • Maquillaje • Tratamientos Faciales • Secado • Peinado • Planchado • Tintes • Hidratación</p>
+    </section>
+    <section id="ubicacion" >
+        <p>P/ C/ V Calle Isaías Medina, 
+Punto de referencia Escuela Simón Rodríguez II, Coro Estado Falcón Venzuela</p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
